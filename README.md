@@ -1,12 +1,12 @@
 # Hi, I'm Alike
 
-I'm Hammed Ali Oyeleye, a software and Web3 developer in Lagos. I build and test practical tools for payments, security, and smart contracts.
+I'm Hammed Ali Oyeleye, a frontend developer and Physics graduate from Lagos State University. I completed Web3Bridge's 16-week blockchain engineering program, learning Solidity and smart contract testing.
 
 **Selected work**
 
-- [Zecceipt](https://github.com/Alike001/zecceipt) — team-built Zcash Testnet payment verification and receipts.
-- [OyaCheck](https://github.com/Alike001/oyacheck) — phishing-link and message explanations in English and Nigerian Pidgin.
-- [Telya](https://github.com/Alike001/telya) — team-built voice and text payments on Stellar Testnet with passkey authorization.
+- [Zecceipt](https://github.com/Alike001/zecceipt) — team-built Zcash Testnet payment verification; **1st place**, Zcash Mini Hackathon.
+- [ReserveRail](https://github.com/Alike001/reserverail-hsk) — team-built stablecoin pilot on HSK Testnet; **3rd place**, EAG HSK track.
+- [Signet](https://github.com/Alike001/signet) — Ledger-backed approval for AI-proposed transactions; earned a **$100 USDC bounty** in Ledger Agent Stack: Build & Show via College.xyz.
 
 I have also contributed to [Ethereum.org](https://github.com/ethereum/ethereum-org-website/pull/19742) and [Erigon](https://github.com/erigontech/erigon/pull/26084).
 
