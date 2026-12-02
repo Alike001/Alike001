@@ -1,6 +1,6 @@
 # Hi, I'm Alike 👋
 
-I'm **Hammed Ali Oyeleye**, a frontend and blockchain engineer based in Ogun State, Nigeria. I hold a BSc in Physics from Lagos State University and completed Web3Bridge's 16-week blockchain engineering program.
+I'm **Hammed Ali Oyeleye**, a frontend and blockchain engineer. I hold a BSc in Physics from Lagos State University and completed Web3Bridge's 16-week blockchain engineering program.
 
 I build usable interfaces and practical Web3 tools, contribute to open source, and participate in hackathons. I'm open to engineering roles and collaborations.
 
